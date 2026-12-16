@@ -1,6 +1,6 @@
-fastapi
-pydantic
-uvicorn
-joblib
-pandas
-scikit-learn
+fastapi==0.168.1
+pydantic==2.14.4
+uvicorn==0.57.0
+joblib==1.6.0
+pandas==3.1.2
+scikit-learn==1.9.0
